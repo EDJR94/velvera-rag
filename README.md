@@ -8,6 +8,8 @@ de onde tirou a resposta. Quando não acha, diz que não encontrou.
 chave nenhuma: o código usa o seu login do gcloud. Depois, o resto sobe para a nuvem. O curso inteiro gasta
 centavos de dólar, e conta nova do Google Cloud ganha US$ 300 de crédito.
 
+![A tela respondendo, com a fonte aberta na página do PDF](docs/tela.png)
+
 ## O que tem aqui
 
 - **46 PDFs**: 38 públicos (manuais, catálogos, políticas) e 8 internos (preços de peças, limites de aprovação,
@@ -136,6 +138,28 @@ O `comparar` roda tudo no seu computador, com um Qdrant na memória, e escreve `
 - **vazamentos**: trechos que a pessoa não podia ver. Tem que ser zero.
 
 A combinação que ganhar vai para o `.env` (`CORTE` e `BUSCA`).
+
+### O resultado
+
+evidência@5 nas 214 perguntas do gabarito que têm resposta (as outras 16 são para recusar):
+
+| corte | vetorial | palavras | híbrida | vetorial + reranking | híbrida + reranking |
+|---|---:|---:|---:|---:|---:|
+| fixo | 95,3% | 91,1% | **97,2%** | 95,8% | 96,3% |
+| recursivo | 96,3% | 89,7% | **98,6%** | 96,7% | 96,7% |
+| por página | 96,7% | 93,5% | **99,5%** | 97,7% | 96,7% |
+| semântico | 95,3% | 90,7% | **97,7%** | 96,3% | 95,3% |
+
+Vazamentos: zero nas 20 combinações. A híbrida ganhou nos quatro cortes, e o reranking piorou a híbrida
+nos quatro, por isso o padrão é `BUSCA=hibrida`. No corte, o por página trouxe a evidência em 4 perguntas a
+mais que o semântico, mas manda 41% mais texto para o modelo a cada pergunta. O padrão ficou `CORTE=semantico`.
+
+### Um erro que o placar achou
+
+"Quanto custa o Wireless Dock?" O assistente respondeu ₹7,999 / $96, com a fonte do lado. O preço certo é
+₹8,999. O ₹7,999 é do Desktop Hub, o produto de cima: no catálogo de acessórios o preço vem no fim do bloco
+de cada produto, e o corte semântico corta antes do preço. Dos 11 trechos desse PDF, 7 começam com o preço
+do produto de cima. A conferência não pega, porque o número está mesmo no trecho. Só o gabarito pegou.
 
 ## Testar sem o Google
 
