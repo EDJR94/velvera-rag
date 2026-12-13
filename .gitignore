@@ -1,0 +1,18 @@
+# Segredos
+.env
+
+# Ambiente e caches
+.venv
+.cache
+__pycache__
+.pytest_cache
+
+# Os PDFs públicos são baixados com scripts/baixar_pdfs.py (não são nossos para redistribuir)
+dados/pdfs/publicos/
+
+# Gerado pelos scripts
+dados/indice/
+resultados/
+
+# Mac
+.DS_Store

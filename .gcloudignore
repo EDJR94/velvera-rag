@@ -1,0 +1,13 @@
+# O que NÃO sobe para o Google Cloud no "gcloud run deploy --source ."
+.gcloudignore
+.git
+.gitignore
+.venv
+.cache
+.env
+dados
+resultados
+testes
+docs
+**/__pycache__
+.pytest_cache

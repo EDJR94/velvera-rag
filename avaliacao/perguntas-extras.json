@@ -1,0 +1,2504 @@
+[
+ {
+  "id": "q55",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "Cliente perdeu os dados depois do conserto. Pra qual equipe eu escalo e em quanto tempo?",
+  "consulta": "A customer lost their data after a repair. Which team do I escalate to and within how much time?",
+  "documentos": [
+   "escalation_matrix"
+  ],
+  "contem": [
+   "4|4h|4 horas"
+  ],
+  "evidencia": "Data loss after repair Data Team 4 hours"
+ },
+ {
+  "id": "q56",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "É a terceira vez que o aparelho volta com o mesmo defeito. Em quanto tempo tenho que escalar?",
+  "consulta": "It is the third time the device comes back with the same defect. How soon do I have to escalate?",
+  "documentos": [
+   "escalation_matrix"
+  ],
+  "contem": [
+   "1|um"
+  ],
+  "evidencia": "Third repair for the same defect Quality Team 1 business day"
+ },
+ {
+  "id": "q57",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Até quanto um atendente nível 2 pode aprovar de reparo por cortesia?",
+  "consulta": "Up to what amount can a level 2 agent approve for a goodwill repair?",
+  "documentos": [
+   "goodwill_limits"
+  ],
+  "contem": [
+   "5,000|5.000|5000"
+  ],
+  "evidencia": "Level 2 agents can approve goodwill repairs up to INR 5,000"
+ },
+ {
+  "id": "q58",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Se o reparo de cortesia passar de 15 mil rúpias, quem tem que aprovar?",
+  "consulta": "If the goodwill repair goes above 15,000 rupees, who has to approve it?",
+  "documentos": [
+   "goodwill_limits"
+  ],
+  "contem": [
+   "diretor regional|diretora regional|diretoria regional|regional director|diretor da região"
+  ],
+  "evidencia": "Above that, the regional director must approve"
+ },
+ {
+  "id": "q59",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Os dados de sono do relógio sumiram depois que o cliente mudou de fuso horário. O que eu falo pra ele?",
+  "consulta": "The watch sleep data disappeared after the customer changed time zones. What should I tell them?",
+  "documentos": [
+   "known_issues"
+  ],
+  "contem": [
+   "sincronização|sincronizar|sincronizado|sincronizada|sincronizações|sincroniza|sincronizarem|sync"
+  ],
+  "evidencia": "Sleep data is missing after a time zone change\\. It returns after the next sync"
+ },
+ {
+  "id": "q60",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "A partir de qual temperatura a câmera do Nexus trava gravando em 8K?",
+  "consulta": "Above what temperature does the Nexus camera freeze when recording in 8K?",
+  "documentos": [
+   "known_issues"
+  ],
+  "contem": [
+   "40"
+  ],
+  "evidencia": "Camera freezes in 8K mode above 40 degrees Celsius"
+ },
+ {
+  "id": "q61",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Qual firmware causa o problema do Edge que para de carregar em 80%?",
+  "consulta": "Which firmware causes the Velvera Edge issue where it stops charging at 80%?",
+  "documentos": [
+   "service_bulletin_sb014"
+  ],
+  "contem": [
+   "6.0.1"
+  ],
+  "evidencia": "Charging firmware 6\\.0\\.1"
+ },
+ {
+  "id": "q62",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Depois de instalar o firmware novo no Edge, quantas vezes tenho que reiniciar?",
+  "consulta": "After installing the new firmware on the Edge, how many times do I have to restart it?",
+  "documentos": [
+   "service_bulletin_sb014"
+  ],
+  "contem": [
+   "2|duas|dois|twice"
+  ],
+  "evidencia": "restart the phone twice"
+ },
+ {
+  "id": "q63",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "Quanto custa a bateria do Edge pra reparo?",
+  "consulta": "How much does the Velvera Edge battery cost for repair?",
+  "documentos": [
+   "spare_parts_prices"
+  ],
+  "contem": [
+   "2,700|2.700|2700"
+  ],
+  "evidencia": "Battery Velvera Edge 2,700"
+ },
+ {
+  "id": "q64",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "Qual o código da peça da tela do Edge?",
+  "consulta": "What is the part code for the Velvera Edge display?",
+  "documentos": [
+   "spare_parts_prices"
+  ],
+  "contem": [
+   "VP-102"
+  ],
+  "evidencia": "VP-102 Display assembly Velvera Edge"
+ },
+ {
+  "id": "q65",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "A pulseira do relógio chega em quantos dias?",
+  "consulta": "How many days does the watch strap take to arrive?",
+  "documentos": [
+   "spare_parts_prices"
+  ],
+  "contem": [
+   "1|um"
+  ],
+  "evidencia": "Watch strap Velvera Watch 900 1 day"
+ },
+ {
+  "id": "q66",
+  "tipo": "interna",
+  "usuario": "caio",
+  "pergunta": "Quanto custa a peça VP-201?",
+  "consulta": "How much does part VP-201 cost?",
+  "documentos": [
+   "spare_parts_prices"
+  ],
+  "contem": [
+   "3,100|3.100|3100"
+  ],
+  "evidencia": "VP-201 Battery Velvera One Pro 3,100"
+ },
+ {
+  "id": "q67",
+  "tipo": "vigencia",
+  "usuario": "dora",
+  "pergunta": "A garantia padrão cobre a bateria em que situação?",
+  "consulta": "In what situation does the standard warranty cover the battery?",
+  "proibidos": [
+   "warranty_handbook_2023"
+  ],
+  "documentos": [
+   "warranty_handbook_2026"
+  ],
+  "contem": [
+   "80"
+  ],
+  "evidencia": "covered for 18 months if capacity drops below 80%"
+ },
+ {
+  "id": "q68",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Quais relógios entram na campanha de troca de bateria?",
+  "consulta": "Which watches are included in the battery replacement campaign?",
+  "documentos": [
+   "watch_battery_campaign"
+  ],
+  "contem": [
+   "VW7"
+  ],
+  "evidencia": "serial numbers starting with VW7"
+ },
+ {
+  "id": "q69",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Velvera Care+ de um smartwatch?",
+  "consulta": "How much does Velvera Care+ cost for a smartwatch?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "1,999|1.999|1999",
+   "3,999|3.999|3999"
+  ],
+  "evidencia": "Smartwatches 24 Months Up to 3 Years \\(₹1,299–₹2,999\\) Velvera Care\\+ \\(₹1,999–₹3,999\\)"
+ },
+ {
+  "id": "q70",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Acessório tem proteção contra dano acidental?",
+  "consulta": "Do accessories have accidental damage protection?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "não|not available|indisponível"
+  ],
+  "evidencia": "Accessories 12 Months 2 Years \\(₹399–₹899\\) Not Available"
+ },
+ {
+  "id": "q71",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em quantos estados e territórios a Velvera tem assistência autorizada?",
+  "consulta": "In how many states and union territories does Velvera have authorized service centers?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "29"
+  ],
+  "evidencia": "service centers across 29 states and union territories"
+ },
+ {
+  "id": "q72",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto tempo em média o cliente espera numa assistência sem agendar?",
+  "consulta": "On average, how long does a customer wait at a service center without an appointment?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "30|30min|30 min|30 minutos"
+  ],
+  "evidencia": "Average walk-in service wait time: <30 minutes"
+ },
+ {
+  "id": "q73",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o horário do reparo expresso?",
+  "consulta": "What are the hours of the express repair service?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "10|10h|10:00|10 AM",
+   "6|18|18h|18:00|6 PM"
+  ],
+  "evidencia": "Service window: 10 AM–6 PM, Mon–Sat"
+ },
+ {
+  "id": "q74",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o número do atendimento telefônico 24 horas?",
+  "consulta": "What is the phone number for 24-hour support?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "1800-123-8358"
+  ],
+  "evidencia": "Call: 1800-123-8358"
+ },
+ {
+  "id": "q75",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Até que horas funciona o atendimento por vídeo?",
+  "consulta": "Until what time is video assistance available?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "9|21|21h|21:00|9 PM"
+  ],
+  "evidencia": "Video Assistance \\(9 AM – 9 PM\\)"
+ },
+ {
+  "id": "q76",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quais linhas têm conserto no mesmo dia?",
+  "consulta": "Which series have same-day repairs?",
+  "documentos": [
+   "warranty_and_service"
+  ],
+  "contem": [
+   "One",
+   "Edge",
+   "Nexus"
+  ],
+  "evidencia": "Applicable for One, Edge, and Nexus series"
+ },
+ {
+  "id": "q77",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o telefone da assistência de Koramangala, em Bangalore?",
+  "consulta": "What is the phone number of the Koramangala service center in Bangalore?",
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "1278"
+  ],
+  "evidencia": "Koramangala Karnataka ?080- ?4633- ?1278"
+ },
+ {
+  "id": "q78",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em que línguas a assistência de Salt Lake, em Kolkata, atende?",
+  "consulta": "What languages does the Salt Lake service center in Kolkata support?",
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "bengali|bengalês|bengala"
+  ],
+  "evidencia": "Salt Lake.{0,150}English, Bengali"
+ },
+ {
+  "id": "q79",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "A assistência de Banjara Hills, em Hyderabad, conserta que tipo de aparelho?",
+  "consulta": "What types of devices does the Banjara Hills service center in Hyderabad repair?",
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "smartwatch|smartwatches|relógio|relógios",
+   "tablet|tablets"
+  ],
+  "evidencia": "Banjara Hills Telangana, Andhra 040- 3571- 9940 Smartwatches, Tablets"
+ },
+ {
+  "id": "q80",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Depois que a assistência recebe o aparelho, em quanto tempo sai o diagnóstico?",
+  "consulta": "After the service center receives the device, how long does the diagnosis take?",
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "24|24h|24 horas"
+  ],
+  "evidencia": "typically within 24 hours of product receipt"
+ },
+ {
+  "id": "q81",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o prazo médio de conserto em Kochi?",
+  "consulta": "What is the average repair turnaround time in Kochi?",
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "2-5|2 a 5|2 e 5"
+  ],
+  "evidencia": "Kochi – MG Road Kerala 0484- 409- 2216 Smartphones, Accessories 2-5 business days"
+ },
+ {
+  "id": "q82",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual versão do sistema vem na linha Start?",
+  "consulta": "Which operating system version does the Start series run?",
+  "documentos": [
+   "software_upgrade_policy",
+   "velevra_start"
+  ],
+  "contem": [
+   "Go"
+  ],
+  "evidencia": "6\\.0 Lite 6\\.0 Go|VelOS v1\\.5 \\(Android 12 Go Edition\\)"
+ },
+ {
+  "id": "q83",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Até quando a linha Edge tem suporte oficial?",
+  "consulta": "Until when does the Edge series have official support?",
+  "documentos": [
+   "software_upgrade_policy"
+  ],
+  "contem": [
+   "2029"
+  ],
+  "evidencia": "Edge Series 3 Years 4 Years October 2029"
+ },
+ {
+  "id": "q84",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quando saem as atualizações grandes do sistema?",
+  "consulta": "When are major OS upgrades released?",
+  "documentos": [
+   "software_upgrade_policy"
+  ],
+  "contem": [
+   "Q2|segundo trimestre|anualmente|uma vez por ano|todo ano|anuais"
+  ],
+  "evidencia": "OS Upgrades: Annually in Q2"
+ },
+ {
+  "id": "q85",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual linha recebe versão beta do VelveraOS?",
+  "consulta": "Which series gets beta versions of VelveraOS?",
+  "documentos": [
+   "software_upgrade_policy"
+  ],
+  "contem": [
+   "Nexus"
+  ],
+  "evidencia": "Nexus series gets Beta Access"
+ },
+ {
+  "id": "q86",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "De quanto em quanto tempo saem correções de bugs e atualização de apps?",
+  "consulta": "How often are bug fixes and app updates released?",
+  "documentos": [
+   "software_upgrade_policy"
+  ],
+  "contem": [
+   "quinzenal|quinzenalmente|quinzenais|duas semanas|bi-weekly|bissemanal|bissemanalmente|bissemanais"
+  ],
+  "evidencia": "Bug Fixes & App Updates: Rolled out bi-weekly"
+ },
+ {
+  "id": "q87",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o pacote Ultimate Power Kit?",
+  "consulta": "How much does the Ultimate Power Kit bundle cost?",
+  "documentos": [
+   "promotional_offers"
+  ],
+  "contem": [
+   "1,29,999|1.29.999|129,999|129.999|129999"
+  ],
+  "evidencia": "Ultimate Power Kit.{0,200}1,29,999"
+ },
+ {
+  "id": "q88",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O que vem no Family Connect Pack?",
+  "consulta": "What comes in the Family Connect Pack?",
+  "documentos": [
+   "promotional_offers"
+  ],
+  "contem": [
+   "Core Max",
+   "Watch SE"
+  ],
+  "evidencia": "Family Connect Pack 2x Velvera Core Max 256GB \\+ 2x Velvera Watch SE"
+ },
+ {
+  "id": "q89",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto o estudante paga no Student Essential Kit?",
+  "consulta": "How much does a student pay for the Student Essential Kit?",
+  "documentos": [
+   "promotional_offers"
+  ],
+  "contem": [
+   "52,999|52.999|52999"
+  ],
+  "evidencia": "Student Essential Kit Velvera Edge 256GB \\+ Velvera Buds ₹52,999"
+ },
+ {
+  "id": "q90",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em quantas lojas parceiras dá pra comprar Velvera na Índia?",
+  "consulta": "In how many partner stores can you buy Velvera in India?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "2,500|2.500|2500"
+  ],
+  "evidencia": "2,500\\+ authorized stores"
+ },
+ {
+  "id": "q91",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Parcelar em 12 vezes tem juros?",
+  "consulta": "Is there interest when paying in 12 installments?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "0|sem juros|zero"
+  ],
+  "evidencia": "12 Months 0% Flagship & Edge series"
+ },
+ {
+  "id": "q92",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o desconto máximo na troca do celular antigo?",
+  "consulta": "What is the maximum discount when trading in an old phone?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "15,000|15.000|15000|15 mil"
+  ],
+  "evidencia": "up to ₹15,000 off when exchanging"
+ },
+ {
+  "id": "q93",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o cashback máximo no cartão de crédito HDFC?",
+  "consulta": "What is the maximum cashback with an HDFC credit card?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "5,000|5.000|5000"
+  ],
+  "evidencia": "HDFC Credit Cards 10% ₹5,000"
+ },
+ {
+  "id": "q94",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a compra mínima pra ganhar o cashback do HDFC?",
+  "consulta": "What is the minimum purchase to get the HDFC cashback?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "30,000|30.000|30000"
+  ],
+  "evidencia": "Min\\. transaction ₹30,000"
+ },
+ {
+  "id": "q95",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o desconto de estudante nas linhas One e Nexus?",
+  "consulta": "What is the student discount on the One and Nexus series?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "5"
+  ],
+  "evidencia": "Exclusive 5% student discount on Velvera One and Nexus"
+ },
+ {
+  "id": "q96",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Até que horas o cliente tem que comprar pra receber no mesmo dia?",
+  "consulta": "By what time does the customer have to order to get same-day delivery?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "2|14|14h|14:00|2 PM"
+  ],
+  "evidencia": "orders placed before 2 PM"
+ },
+ {
+  "id": "q97",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o WhatsApp de ajuda pra compra?",
+  "consulta": "What is the WhatsApp number for purchase assistance?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "91234 56789|9123456789|91234-56789"
+  ],
+  "evidencia": "WhatsApp: Message us at \\+91 91234 56789"
+ },
+ {
+  "id": "q98",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "A partir de quantas unidades a empresa tem preço personalizado?",
+  "consulta": "From how many units does a company get custom pricing?",
+  "documentos": [
+   "purchasing"
+  ],
+  "contem": [
+   "10"
+  ],
+  "evidencia": "Custom pricing for orders of 10\\+ units"
+ },
+ {
+  "id": "q99",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Velvera One de 256 GB?",
+  "consulta": "How much does the 256 GB Velvera One cost?",
+  "documentos": [
+   "velvera_one",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "54,999|54.999|54999"
+  ],
+  "evidencia": "256GB 8GB 256GB ₹54,999|One 256GB 6\\.5. AMOLED, 120Hz 256GB 8GB Dual AI Cameras \\(50MP\\+12MP\\) ₹54,999"
+ },
+ {
+  "id": "q100",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Velvera One aceita cartão de memória?",
+  "consulta": "Does the Velvera One support a memory card?",
+  "documentos": [
+   "velvera_one"
+  ],
+  "contem": [
+   "1TB|1 TB|microSD"
+  ],
+  "evidencia": "Expandable Storage: Up to 1TB via microSD"
+ },
+ {
+  "id": "q101",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em quanto tempo o Velvera One carrega de 0 a 100%?",
+  "consulta": "How long does the Velvera One take to charge from 0 to 100%?",
+  "documentos": [
+   "velvera_one"
+  ],
+  "contem": [
+   "38|38min|38 min|38 minutos"
+  ],
+  "evidencia": "0–100% in 38 minutes"
+ },
+ {
+  "id": "q102",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o tamanho da tela do Velvera One?",
+  "consulta": "What is the screen size of the Velvera One?",
+  "documentos": [
+   "velvera_one",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "6.5|6,5"
+  ],
+  "evidencia": "Size: 6\\.5 inches|One 128GB 6\\.5. AMOLED"
+ },
+ {
+  "id": "q103",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O One Pro tem zoom óptico de quantas vezes?",
+  "consulta": "How many times optical zoom does the One Pro have?",
+  "documentos": [
+   "velvera_one_pro"
+  ],
+  "contem": [
+   "3x|3 vezes|3×|três vezes"
+  ],
+  "evidencia": "Telephoto: 10MP, 3x Optical Zoom"
+ },
+ {
+  "id": "q104",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a capacidade da bateria do One Pro?",
+  "consulta": "What is the battery capacity of the One Pro?",
+  "documentos": [
+   "velvera_one_pro"
+  ],
+  "contem": [
+   "5100|5100mAh|5.100|5,100|5.100mAh|5100 mAh"
+  ],
+  "evidencia": "Battery Capacity: 5100mAh"
+ },
+ {
+  "id": "q105",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o One Pro de 1 TB?",
+  "consulta": "How much does the 1 TB One Pro cost?",
+  "documentos": [
+   "velvera_one_pro",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "84,999|84.999|84999"
+  ],
+  "evidencia": "1TB 16GB 1TB ₹84,999|One Pro 1TB 6\\.7. AMOLED HDR10\\+ 1TB 16GB Triple Lens \\+ Macro \\(64MP\\) ₹84,999"
+ },
+ {
+  "id": "q106",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o brilho máximo da tela do One Ultra?",
+  "consulta": "What is the peak brightness of the One Ultra display?",
+  "documentos": [
+   "velvera_one_ultra"
+  ],
+  "contem": [
+   "1800|1.800|1,800"
+  ],
+  "evidencia": "Brightness: 1800 nits peak|1800 nits brightness"
+ },
+ {
+  "id": "q107",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o One Ultra de 2 TB?",
+  "consulta": "How much does the 2 TB One Ultra cost?",
+  "documentos": [
+   "velvera_one_ultra",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "1,24,999|1.24.999|124,999|124.999|124999"
+  ],
+  "evidencia": "2TB 20GB 2TB ₹1,24,999|One Ultra 2TB 6\\.9. LTPO 2\\.0, 144Hz 2TB 20GB Quad Camera \\+ Periscope Zoom ₹1,24,999"
+ },
+ {
+  "id": "q108",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o zoom digital máximo do One Ultra?",
+  "consulta": "What is the maximum digital zoom of the One Ultra?",
+  "documentos": [
+   "velvera_one_ultra"
+  ],
+  "contem": [
+   "100x|100 vezes|100×"
+  ],
+  "evidencia": "100x Digital Zoom|100x digital zoom"
+ },
+ {
+  "id": "q109",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a certificação militar de resistência do One Ultra?",
+  "consulta": "What military ruggedness certification does the One Ultra have?",
+  "documentos": [
+   "velvera_one_ultra"
+  ],
+  "contem": [
+   "MIL-STD-810H"
+  ],
+  "evidencia": "MIL-STD-810H"
+ },
+ {
+  "id": "q110",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto pesa o Velvera Edge?",
+  "consulta": "How much does the Velvera Edge weigh?",
+  "documentos": [
+   "velvera_edge"
+  ],
+  "contem": [
+   "162|162g|162 g"
+  ],
+  "evidencia": "Weight: 162g"
+ },
+ {
+  "id": "q111",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Edge tem entrada de fone P2?",
+  "consulta": "Does the Edge have a 3.5 mm headphone jack?",
+  "documentos": [
+   "velvera_edge"
+  ],
+  "contem": [
+   "não"
+  ],
+  "evidencia": "No 3\\.5mm jack"
+ },
+ {
+  "id": "q112",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a potência do carregamento com fio do Edge Pro?",
+  "consulta": "What is the wired charging power of the Edge Pro?",
+  "documentos": [
+   "velvera_edge"
+  ],
+  "contem": [
+   "45W|45 W|45 watts"
+  ],
+  "evidencia": "Charging: 45W Fast Charging \\(wired\\)"
+ },
+ {
+  "id": "q113",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Edge Pro de 512 GB?",
+  "consulta": "How much does the 512 GB Edge Pro cost?",
+  "documentos": [
+   "velvera_edge",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "61,999|61.999|61999"
+  ],
+  "evidencia": "Edge Pro 512GB.{0,120}61,999"
+ },
+ {
+  "id": "q114",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o chip do Nexus 1 Pro?",
+  "consulta": "Which chipset does the Nexus 1 Pro use?",
+  "documentos": [
+   "velvera_nexus"
+  ],
+  "contem": [
+   "PrimeChip Ultra"
+  ],
+  "evidencia": "Chipset Velvera PrimeChip Ultra"
+ },
+ {
+  "id": "q115",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Nexus 1 de 512 GB?",
+  "consulta": "How much does the 512 GB Nexus 1 cost?",
+  "documentos": [
+   "velvera_nexus",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "67,999|67.999|67999"
+  ],
+  "evidencia": "Nexus 1 512GB 512GB UFS 4 12GB ₹67,999|Nexus 1 512GB NeuralCore X 6\\.6. HDR10 OLED 512GB / 12GB On-device transcription, Auto-summary, Smart Edit ₹67,999"
+ },
+ {
+  "id": "q116",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a potência de carregamento com fio do Nexus 1 Pro?",
+  "consulta": "What is the wired charging power of the Nexus 1 Pro?",
+  "documentos": [
+   "velvera_nexus"
+  ],
+  "contem": [
+   "80W|80 W|80 watts"
+  ],
+  "evidencia": "5200mAh, 80W wired"
+ },
+ {
+  "id": "q117",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em que ano o Nexus 1 foi lançado?",
+  "consulta": "What year was the Nexus 1 launched?",
+  "documentos": [
+   "velvera_nexus"
+  ],
+  "contem": [
+   "2024"
+  ],
+  "evidencia": "Launch Year 2024"
+ },
+ {
+  "id": "q118",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o processador do Core Max?",
+  "consulta": "What processor does the Core Max have?",
+  "documentos": [
+   "velvera_core",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "695"
+  ],
+  "evidencia": "Core Max.{0,80}Snapdragon 695|Qualcomm Snapdragon 695"
+ },
+ {
+  "id": "q119",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Core tem entrada pra fone de ouvido?",
+  "consulta": "Does the Core have a headphone jack?",
+  "documentos": [
+   "velvera_core"
+  ],
+  "contem": [
+   "sim|3.5mm|3,5 mm|3.5 mm|3,5mm|tem"
+  ],
+  "evidencia": "3\\.5mm headphone jack, noise-canceling"
+ },
+ {
+  "id": "q120",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Core Plus?",
+  "consulta": "How much does the Core Plus cost?",
+  "documentos": [
+   "velvera_core",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "34,999|34.999|34999"
+  ],
+  "evidencia": "Core Plus 256GB.{0,120}34,999"
+ },
+ {
+  "id": "q121",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Core é à prova d'água?",
+  "consulta": "Is the Core waterproof?",
+  "documentos": [
+   "velvera_core"
+  ],
+  "contem": [
+   "IP52"
+  ],
+  "evidencia": "Water-repellent nano-coating \\(IP52\\)"
+ },
+ {
+  "id": "q122",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a potência do carregador do Core Max?",
+  "consulta": "What is the charging power of the Core Max?",
+  "documentos": [
+   "velvera_core"
+  ],
+  "contem": [
+   "25W|25 W|25 watts"
+  ],
+  "evidencia": "6000mAh, 25W fast charging|Max - 25W"
+ },
+ {
+  "id": "q123",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Start de 32 GB aceita cartão de memória de até quanto?",
+  "consulta": "Up to what size memory card does the 32 GB Start support?",
+  "documentos": [
+   "velevra_start"
+  ],
+  "contem": [
+   "256GB|256 GB"
+  ],
+  "evidencia": "32GB internal, expandable up to 256GB"
+ },
+ {
+  "id": "q124",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quantas horas de conversa aguenta a bateria do Start Plus?",
+  "consulta": "How many hours of talk time does the Start Plus battery last?",
+  "documentos": [
+   "velevra_start"
+  ],
+  "contem": [
+   "26"
+  ],
+  "evidencia": "up to 26 hrs talk time"
+ },
+ {
+  "id": "q125",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o preço do Start Plus de 128 GB?",
+  "consulta": "What is the price of the 128 GB Start Plus?",
+  "documentos": [
+   "velevra_start",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "19,999|19.999|19999"
+  ],
+  "evidencia": "Start Plus 128GB.{0,60}19,999"
+ },
+ {
+  "id": "q126",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Velvera Plus de 3 anos para o Nexus?",
+  "consulta": "How much does the 3-year Velvera Plus plan cost for the Nexus?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "12,499|12.499|12499"
+  ],
+  "evidencia": "\\(Nexus\\) 3 Years ₹12,499"
+ },
+ {
+  "id": "q127",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em até quantos dias depois da compra dá pra contratar o Velvera Plus?",
+  "consulta": "Within how many days after purchase can you enroll in Velvera Plus?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "120"
+  ],
+  "evidencia": "Within 120 days of original purchase date"
+ },
+ {
+  "id": "q128",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a franquia pra acionar o Velvera Plus por dano na tela?",
+  "consulta": "What is the deductible for a screen damage claim under Velvera Plus?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "1,199|1.199|1199"
+  ],
+  "evidencia": "screen: ₹1,199"
+ },
+ {
+  "id": "q129",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Se o cliente desistir do Velvera Plus, em quantos dias ele tem reembolso total?",
+  "consulta": "If the customer cancels Velvera Plus, within how many days do they get a full refund?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "30"
+  ],
+  "evidencia": "Full refund within 30 days of plan activation"
+ },
+ {
+  "id": "q130",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail pra abrir sinistro do Velvera Plus?",
+  "consulta": "What is the email to file a Velvera Plus claim?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "plus.support@velvera.com"
+  ],
+  "evidencia": "plus\\.support@velvera\\.com"
+ },
+ {
+  "id": "q131",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O plano Velvera Plus do tablet cobre a caneta?",
+  "consulta": "Does the Velvera Plus plan for tablets cover the stylus?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "Pencil|caneta"
+  ],
+  "evidencia": "Also covers Velvera Pencil & Keyboard"
+ },
+ {
+  "id": "q132",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quantas trocas de bateria o Velvera Plus cobre?",
+  "consulta": "How many battery replacements does Velvera Plus cover?",
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "2|duas|dois"
+  ],
+  "evidencia": "Up to 2 times/plan|max 2 batteries"
+ },
+ {
+  "id": "q133",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Pad 11 de 256 GB?",
+  "consulta": "How much does the 256 GB Pad 11 cost?",
+  "documentos": [
+   "velvera_pad",
+   "tablet_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "37,999|37.999|37999"
+  ],
+  "evidencia": "Pad 11. 256GB.{0,100}37,999"
+ },
+ {
+  "id": "q134",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a bateria do Pad Pro?",
+  "consulta": "What is the battery capacity of the Pad Pro?",
+  "documentos": [
+   "velvera_pad"
+  ],
+  "contem": [
+   "11,000|11.000|11000|11,000mAh|11.000mAh|11000mAh|11.000 mAh"
+  ],
+  "evidencia": "11,000mAh"
+ },
+ {
+  "id": "q135",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quantos níveis de pressão a caneta Velvera Pencil tem?",
+  "consulta": "How many pressure levels does the Velvera Pencil have?",
+  "documentos": [
+   "velvera_pad",
+   "accessories",
+   "tablet_usage_guide"
+  ],
+  "contem": [
+   "4096|4.096|4,096"
+  ],
+  "evidencia": "4096 (levels of )?pressure|Pressure Sensitivity 4096 levels"
+ },
+ {
+  "id": "q136",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Pad Pro tem entrada de fone de ouvido?",
+  "consulta": "Does the Pad Pro have a headphone jack?",
+  "documentos": [
+   "velvera_pad"
+  ],
+  "contem": [
+   "não"
+  ],
+  "evidencia": "No headphone jack"
+ },
+ {
+  "id": "q137",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto pesa o Pad 11?",
+  "consulta": "How much does the Pad 11 weigh?",
+  "documentos": [
+   "velvera_pad"
+  ],
+  "contem": [
+   "510|510g|510 g"
+  ],
+  "evidencia": "6\\.9 mm - 510g"
+ },
+ {
+  "id": "q138",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Até quantos metros de profundidade o Watch Premium aguenta?",
+  "consulta": "Up to what depth in meters is the Watch Premium water resistant?",
+  "documentos": [
+   "velvera_watch",
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "100|100m|100 m|100 metros"
+  ],
+  "evidencia": "Premium: 10 ATM \\(100m\\)|Water Resistant up to 100m|10ATM \\(100m, Premium\\)|Water resistance up to 100m"
+ },
+ {
+  "id": "q139",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Watch Deluxe de 42 mm?",
+  "consulta": "How much does the 42 mm Watch Deluxe cost?",
+  "documentos": [
+   "velvera_watch",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "32,999|32.999|32999"
+  ],
+  "evidencia": "Deluxe 42mm.{0,120}32,999"
+ },
+ {
+  "id": "q140",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O Watch Standard tem GPS?",
+  "consulta": "Does the Watch Standard have GPS?",
+  "documentos": [
+   "velvera_watch",
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "não"
+  ],
+  "evidencia": "Standard 42mm/46mm 5\\.2 No No Yes Yes No|enable integrated GPS \\(Deluxe & Premium\\)"
+ },
+ {
+  "id": "q141",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto pesa o Watch Premium?",
+  "consulta": "How much does the Watch Premium weigh?",
+  "documentos": [
+   "velvera_watch"
+  ],
+  "contem": [
+   "56|56g|56 g"
+  ],
+  "evidencia": "Premium 49mm: 56g"
+ },
+ {
+  "id": "q142",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em quanto tempo o Watch Premium carrega 80%?",
+  "consulta": "How long does the Watch Premium take to charge to 80%?",
+  "documentos": [
+   "velvera_watch",
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "40|40min|40 min|40 minutos"
+  ],
+  "evidencia": "\\(80%/40min\\)|80% in 40 minutes \\(Premium 49mm\\)"
+ },
+ {
+  "id": "q143",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto de música dá pra guardar no relógio?",
+  "consulta": "How much music can be stored on the watch?",
+  "documentos": [
+   "velvera_watch",
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "8GB|8 GB"
+  ],
+  "evidencia": "Up to 8GB|up to 8GB of music"
+ },
+ {
+  "id": "q144",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a versão mínima do iOS pra usar o relógio?",
+  "consulta": "What is the minimum iOS version to use the watch?",
+  "documentos": [
+   "velvera_watch",
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "13"
+  ],
+  "evidencia": "iOS 13\\+"
+ },
+ {
+  "id": "q145",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto tempo de bateria os Buds Premium têm contando o estojo?",
+  "consulta": "How much total battery life do the Buds Premium have including the case?",
+  "documentos": [
+   "velvera_audio",
+   "audio_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "36"
+  ],
+  "evidencia": "36 hours total with case|Premium.{0,100}36 ?hrs"
+ },
+ {
+  "id": "q146",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o fone Headphones Premium?",
+  "consulta": "How much do the Headphones Premium cost?",
+  "documentos": [
+   "velvera_audio",
+   "audio_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "39,999|39.999|39999"
+  ],
+  "evidencia": "Headphones Premium.{0,150}39,999"
+ },
+ {
+  "id": "q147",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Com 10 minutos de carga, quanto tempo o Headphones Deluxe toca?",
+  "consulta": "With 10 minutes of charging, how long do the Headphones Deluxe play?",
+  "documentos": [
+   "velvera_audio"
+  ],
+  "contem": [
+   "3|3h|3hrs|3 hrs|3 horas"
+  ],
+  "evidencia": "10 min = 3 hrs playback"
+ },
+ {
+  "id": "q148",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Como liga e desliga o cancelamento de ruído dos Buds?",
+  "consulta": "How do you turn noise cancellation on and off on the Buds?",
+  "documentos": [
+   "audio_usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "Tap and hold both buds: Turn ANC on/off"
+ },
+ {
+  "id": "q149",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Por quantos segundos seguro os Buds Premium pra parear de novo?",
+  "consulta": "For how many seconds do I hold the Buds Premium to re-pair them?",
+  "documentos": [
+   "audio_usage_guide"
+  ],
+  "contem": [
+   "5|5s|cinco"
+  ],
+  "evidencia": "re-pair via holding both bud buttons for 5s"
+ },
+ {
+  "id": "q150",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual codec o Headphones Premium usa pra som sem perda no Bluetooth?",
+  "consulta": "Which codec do the Headphones Premium use for lossless Bluetooth audio?",
+  "documentos": [
+   "velvera_audio",
+   "audio_usage_guide"
+  ],
+  "contem": [
+   "LDAC"
+  ],
+  "evidencia": "LDAC"
+ },
+ {
+  "id": "q151",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a proteção contra água dos Buds Deluxe?",
+  "consulta": "What water resistance rating do the Buds Deluxe have?",
+  "documentos": [
+   "velvera_audio",
+   "audio_usage_guide"
+  ],
+  "contem": [
+   "IPX5"
+  ],
+  "evidencia": "Water Resistance: IPX5|IPX5 rated for improved water resistance"
+ },
+ {
+  "id": "q152",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Wireless Dock?",
+  "consulta": "How much does the Wireless Dock cost?",
+  "documentos": [
+   "accessories",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "8,999|8.999|8999"
+  ],
+  "evidencia": "5W buds pad.{0,300}₹8,999|Wireless Dock Phones \\+ Watch \\+ Buds 3-in-1 Charging Station ₹8,999"
+ },
+ {
+  "id": "q153",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quantas portas tem o Desktop Hub?",
+  "consulta": "How many ports does the Desktop Hub have?",
+  "documentos": [
+   "accessories",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "4|quatro"
+  ],
+  "evidencia": "4-port output|4-Port, Wireless Pad"
+ },
+ {
+  "id": "q154",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a capacidade da bateria SuperSafe?",
+  "consulta": "What is the capacity of the SuperSafe Battery?",
+  "documentos": [
+   "accessories",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "5000|5.000|5,000|5000mAh|5.000mAh|5000 mAh"
+  ],
+  "evidencia": "5000mAh high-density lithium-polymer|SuperSafe Battery One Series 5000mAh"
+ },
+ {
+  "id": "q155",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "A capinha Rugged aguenta queda de que altura?",
+  "consulta": "From what height can the Rugged Case withstand a drop?",
+  "documentos": [
+   "accessories"
+  ],
+  "contem": [
+   "3m|3 m|3 metros|três metros"
+  ],
+  "evidencia": "3m drop-tested"
+ },
+ {
+  "id": "q156",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa a película de tela da Velvera?",
+  "consulta": "How much does Velvera's screen protector cost?",
+  "documentos": [
+   "accessories",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "1,999|1.999|1999"
+  ],
+  "evidencia": "Screen Protector.{0,400}₹1,999|Screen Protector All Phone Models Sapphire Glass ₹1,999"
+ },
+ {
+  "id": "q157",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto tempo dura a bateria da Velvera Pencil?",
+  "consulta": "How long does the Velvera Pencil battery last?",
+  "documentos": [
+   "accessories"
+  ],
+  "contem": [
+   "12"
+  ],
+  "evidencia": "Battery Life: Up to 12 hours \\(1-hour full charge\\)"
+ },
+ {
+  "id": "q158",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o teclado do tablet?",
+  "consulta": "How much does the tablet keyboard cost?",
+  "documentos": [
+   "accessories",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "12,999|12.999|12999"
+  ],
+  "evidencia": "Velvera Keyboard.{0,500}₹12,999|Keyboard Velvera Pad Series Backlit, Magnetic ₹12,999"
+ },
+ {
+  "id": "q159",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O suporte Stand Pro serve pra tablet de até quantas polegadas?",
+  "consulta": "The Stand Pro supports tablets up to how many inches?",
+  "documentos": [
+   "accessories"
+  ],
+  "contem": [
+   "13"
+  ],
+  "evidencia": "up to 13"
+ },
+ {
+  "id": "q160",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Usar carregador rápido de outra marca pode tirar a garantia?",
+  "consulta": "Can using a fast charger from another brand void the warranty?",
+  "documentos": [
+   "usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "non-certified high-wattage chargers\\. This may void your warranty"
+ },
+ {
+  "id": "q161",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Fazer root no celular cancela o Care+?",
+  "consulta": "Does rooting the phone cancel Care+?",
+  "documentos": [
+   "usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "invalidates all warranty and Care\\+ protection plans"
+ },
+ {
+  "id": "q162",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Como se chama o programa de reciclagem da Velvera?",
+  "consulta": "What is Velvera's recycling program called?",
+  "documentos": [
+   "usage_guide",
+   "environmental_policy"
+  ],
+  "contem": [
+   "TakeBack+"
+  ],
+  "evidencia": "TakeBack\\+ program"
+ },
+ {
+  "id": "q163",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O carregador GaN de 65W carrega aparelho de outra marca?",
+  "consulta": "Can the 65W GaN charger charge devices from other brands?",
+  "documentos": [
+   "usage_guide_chargers"
+  ],
+  "contem": [
+   "PD 3.0|QC 4.0"
+  ],
+  "evidencia": "Can I charge non-Velvera devices\\? A: Yes, if they support PD 3\\.0 or QC 4\\.0"
+ },
+ {
+  "id": "q164",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "A bateria SuperSafe não liga. O que eu faço?",
+  "consulta": "The SuperSafe Battery won't turn on. What should I do?",
+  "documentos": [
+   "usage_guide_chargers"
+  ],
+  "contem": [
+   "30|30min|30 min|30 minutos"
+  ],
+  "evidencia": "Recharge via USB-C for at least 30 minutes"
+ },
+ {
+  "id": "q165",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a potência do adaptador que vem com o Wireless Dock?",
+  "consulta": "What is the power of the adapter included with the Wireless Dock?",
+  "documentos": [
+   "usage_guide_chargers",
+   "accessories"
+  ],
+  "contem": [
+   "30W|30 W|30 watts"
+  ],
+  "evidencia": "included 30W USB-C adapter|USB-C PD 30W \\(adapter included\\)"
+ },
+ {
+  "id": "q166",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Com quanto de carga eu guardo a SuperSafe se não for usar por muito tempo?",
+  "consulta": "At what charge level should I store the SuperSafe Battery if I won't use it for a long time?",
+  "documentos": [
+   "usage_guide_chargers"
+  ],
+  "contem": [
+   "50"
+  ],
+  "evidencia": "Store at 50% charge"
+ },
+ {
+  "id": "q167",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Como troco de caneta pra borracha na Velvera Pencil?",
+  "consulta": "How do I switch between pen and eraser on the Velvera Pencil?",
+  "documentos": [
+   "productivity_tools_usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "Double-tap near the tip to switch between pen and eraser"
+ },
+ {
+  "id": "q168",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O teclado do tablet não é reconhecido. O que fazer?",
+  "consulta": "The tablet keyboard is not recognized. What should I do?",
+  "documentos": [
+   "productivity_tools_usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "Keyboard unrecognized\\? Detach and reattach"
+ },
+ {
+  "id": "q169",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto sai a configuração de exemplo Student Value Pack?",
+  "consulta": "How much is the Student Value Pack example configuration?",
+  "documentos": [
+   "build_your_own"
+  ],
+  "contem": [
+   "23,497|23.497|23497"
+  ],
+  "evidencia": "₹23,497"
+ },
+ {
+  "id": "q170",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "No programa de montar o próprio aparelho, qual o e-mail pra pedidos de empresas?",
+  "consulta": "In the build-your-own device program, what is the email for business orders?",
+  "documentos": [
+   "build_your_own",
+   "contact_info",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "business@velvera.com"
+  ],
+  "evidencia": "business orders or fleet solutions, please contact business@Velvera\\.com|B2B & Partnerships: business@velvera\\.com|Business Inquiries: business@Velvera\\.com"
+ },
+ {
+  "id": "q171",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quais opções de garantia o Build Your Own oferece?",
+  "consulta": "What warranty options does Build Your Own offer?",
+  "documentos": [
+   "build_your_own"
+  ],
+  "contem": [
+   "1",
+   "2",
+   "3"
+  ],
+  "evidencia": "Warranty 1 Year Standard, 2 Years Extended, 3 Years Premium"
+ },
+ {
+  "id": "q172",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Nexus 1 Pro edição Iridescent Aurora?",
+  "consulta": "How much does the Nexus 1 Pro Iridescent Aurora edition cost?",
+  "documentos": [
+   "special_editions"
+  ],
+  "contem": [
+   "99,999|99.999|99999"
+  ],
+  "evidencia": "Iridescent Aurora.{0,250}99,999"
+ },
+ {
+  "id": "q173",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quantas unidades existem da edição Prism do Nexus?",
+  "consulta": "How many units of the Nexus Prism edition exist?",
+  "documentos": [
+   "special_editions"
+  ],
+  "contem": [
+   "600"
+  ],
+  "evidencia": "Limited to 600 units"
+ },
+ {
+  "id": "q174",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o preço do relógio edição Mariner?",
+  "consulta": "What is the price of the Mariner edition watch?",
+  "documentos": [
+   "special_editions"
+  ],
+  "contem": [
+   "69,999|69.999|69999"
+  ],
+  "evidencia": "Mariner.{0,250}69,999"
+ },
+ {
+  "id": "q175",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O que vem na Anniversary Experience Box?",
+  "consulta": "What is included in the Anniversary Experience Box?",
+  "documentos": [
+   "special_editions"
+  ],
+  "contem": [
+   "Sakura",
+   "Heritage"
+  ],
+  "evidencia": "Anniversary Experience Box Velvera One Pro Anniversary Edition \\+ Buds Sakura \\+ Watch Heritage"
+ },
+ {
+  "id": "q176",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail pra pré-venda das edições de colecionador?",
+  "consulta": "What is the email for pre-orders of collector's editions?",
+  "documentos": [
+   "special_editions"
+  ],
+  "contem": [
+   "collectors@velvera.com"
+  ],
+  "evidencia": "collectors@velvera\\.com"
+ },
+ {
+  "id": "q177",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Que prêmio de design o One Pro ganhou?",
+  "consulta": "What design award did the One Pro win?",
+  "documentos": [
+   "awards_and_recognition"
+  ],
+  "contem": [
+   "Red Dot"
+  ],
+  "evidencia": "Red Dot Product Design Award \\(2025\\) – Velvera One Pro|Red Dot.{0,120}One Pro"
+ },
+ {
+  "id": "q178",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em que ano a Velvera ganhou o prêmio de inovação em privacidade da autoridade europeia?",
+  "consulta": "In what year did Velvera win the privacy innovation award from the European authority?",
+  "documentos": [
+   "awards_and_recognition"
+  ],
+  "contem": [
+   "2024"
+  ],
+  "evidencia": "Privacy Innovation Award – European Data Protection Authority \\(2024\\)|Privacy Innovation Award – Mobile European Data Protection Authority 2024"
+ },
+ {
+  "id": "q179",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual celular a TechRadar escolheu como o melhor premium?",
+  "consulta": "Which phone did TechRadar choose as the best premium smartphone?",
+  "documentos": [
+   "awards_and_recognition"
+  ],
+  "contem": [
+   "Ultra"
+  ],
+  "evidencia": "Velvera One Ultra named the premium smartphone of the year|TechRadar Global Awards 2025Velvera One Ultra"
+ },
+ {
+  "id": "q180",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual foi o resultado da Velvera na EcoVadis?",
+  "consulta": "What was Velvera's result in EcoVadis?",
+  "documentos": [
+   "awards_and_recognition"
+  ],
+  "contem": [
+   "Gold|ouro|5%|5"
+  ],
+  "evidencia": "top 5% globally|Gold EcoVadis Certification"
+ },
+ {
+  "id": "q181",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail da assessoria de imprensa?",
+  "consulta": "What is the press office email?",
+  "documentos": [
+   "contact_info",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "media@velvera.com"
+  ],
+  "evidencia": "media@velvera\\.com"
+ },
+ {
+  "id": "q182",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em que dias e horários funciona a linha 1800-Velvera-1?",
+  "consulta": "On which days and hours is the 1800-Velvera-1 line available?",
+  "documentos": [
+   "contact_info"
+  ],
+  "contem": [
+   "9|9h|9 h|9:00|9 AM"
+  ],
+  "evidencia": "1800-Velvera-1 \\(1800-8358372\\) Available Monday to Saturday, 9 AM – 9 PM IST"
+ },
+ {
+  "id": "q183",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail de relações com investidores?",
+  "consulta": "What is the investor relations email?",
+  "documentos": [
+   "contact_info",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "investors@velvera.com"
+  ],
+  "evidencia": "investors@velvera\\.com"
+ },
+ {
+  "id": "q184",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Em quanto tempo a empresa recebe um gerente de conta dedicado no plano corporativo?",
+  "consulta": "How soon does a company get a dedicated account manager in the corporate plan?",
+  "documentos": [
+   "corporate_booking"
+  ],
+  "contem": [
+   "48|48h|48 horas"
+  ],
+  "evidencia": "Dedicated Account Manager Assignment within 48 hours"
+ },
+ {
+  "id": "q185",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail da mesa de vendas corporativas?",
+  "consulta": "What is the corporate sales desk email?",
+  "documentos": [
+   "corporate_booking"
+  ],
+  "contem": [
+   "corpbusiness@velvera.com"
+  ],
+  "evidencia": "Corporate Sales Desk: corpbusiness@velvera\\.com"
+ },
+ {
+  "id": "q186",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quais opções de SLA de troca o plano corporativo oferece?",
+  "consulta": "What replacement SLA options does the corporate plan offer?",
+  "documentos": [
+   "corporate_booking"
+  ],
+  "contem": [
+   "6|6h|6hr|6 horas"
+  ],
+  "evidencia": "SLA upgrades \\(6hr or next-business-day replacement\\)"
+ },
+ {
+  "id": "q187",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Onde a empresa acompanha o histórico de chamados de suporte?",
+  "consulta": "Where can the company track its support ticket history?",
+  "documentos": [
+   "corporate_booking_faqs"
+  ],
+  "contem": [
+   "Dashboard|painel"
+  ],
+  "evidencia": "Enterprise Dashboard provides real-time device status"
+ },
+ {
+  "id": "q188",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Até quando a Velvera quer usar só energia elétrica renovável?",
+  "consulta": "By when does Velvera want to use only renewable electricity?",
+  "documentos": [
+   "environmental_policy"
+  ],
+  "contem": [
+   "2027"
+  ],
+  "evidencia": "100% renewable electricity by 2027"
+ },
+ {
+  "id": "q189",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quando a fabricação da Velvera deve chegar ao net zero?",
+  "consulta": "When should Velvera's manufacturing reach net zero?",
+  "documentos": [
+   "environmental_policy"
+  ],
+  "contem": [
+   "2028"
+  ],
+  "evidencia": "Net Zero Manufacturing by 2028"
+ },
+ {
+  "id": "q190",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Que certificação ambiental todos os tablets da Velvera têm?",
+  "consulta": "What environmental certification do all Velvera tablets have?",
+  "documentos": [
+   "environmental_policy"
+  ],
+  "contem": [
+   "EPEAT"
+  ],
+  "evidencia": "EPEAT Gold Awarded to all Velvera tablets"
+ },
+ {
+  "id": "q191",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto menos embalagem o Velvera One usa em relação à geração anterior?",
+  "consulta": "How much less packaging does the Velvera One use compared to the previous generation?",
+  "documentos": [
+   "environmental_policy"
+  ],
+  "contem": [
+   "30"
+  ],
+  "evidencia": "30% less packaging volume"
+ },
+ {
+  "id": "q192",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Os preços da Velvera já incluem imposto?",
+  "consulta": "Do Velvera prices already include tax?",
+  "documentos": [
+   "terms_and_conditions",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "GST|sim"
+  ],
+  "evidencia": "All listed prices include GST|All prices are inclusive of GST"
+ },
+ {
+  "id": "q193",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail do jurídico da Velvera?",
+  "consulta": "What is the email of Velvera's legal team?",
+  "documentos": [
+   "terms_and_conditions"
+  ],
+  "contem": [
+   "legal@velvera.com"
+  ],
+  "evidencia": "legal@velvera\\.com"
+ },
+ {
+  "id": "q194",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual linha tem botão físico pra desligar microfone e câmera?",
+  "consulta": "Which series has a hardware switch to turn off the microphone and camera?",
+  "documentos": [
+   "terms_and_conditions"
+  ],
+  "contem": [
+   "Nexus"
+  ],
+  "evidencia": "hardware kill-switch options \\(Nexus series\\)"
+ },
+ {
+  "id": "q195",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Dá pra juntar uma promoção com outro desconto?",
+  "consulta": "Can a promotion be combined with another discount?",
+  "documentos": [
+   "terms_and_conditions"
+  ],
+  "contem": [
+   "não"
+  ],
+  "evidencia": "Cannot be combined with other discounts unless explicitly stated"
+ },
+ {
+  "id": "q196",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o horário da loja de Connaught Place, em Delhi?",
+  "consulta": "What are the opening hours of the Connaught Place store in Delhi?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "8:30|20:30|20h30"
+  ],
+  "evidencia": "Connaught Place.{0,80}10 AM - 8:30 PM"
+ },
+ {
+  "id": "q197",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quem é o gerente da loja do Lulu Mall, em Kochi?",
+  "consulta": "Who is the manager of the Lulu Mall store in Kochi?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "Thomas Mathew"
+  ],
+  "evidencia": "Lulu Mall.{0,120}Thomas Mathew"
+ },
+ {
+  "id": "q198",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o tempo de espera na assistência de Indore?",
+  "consulta": "What is the walk-in wait time at the Indore service center?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "15"
+  ],
+  "evidencia": "Aries Service Point.{0,250}15 min"
+ },
+ {
+  "id": "q199",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o e-mail da assistência autorizada de Noida?",
+  "consulta": "What is the email of the authorized service center in Noida?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "nexus.noida@velvera.com|nexus.noida@velvera.comISO"
+  ],
+  "evidencia": "nexus\\.noida@velvera\\.com"
+ },
+ {
+  "id": "q200",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Desde quando a assistência NewEdge, de Jaipur, é certificada?",
+  "consulta": "Since when has the NewEdge service center in Jaipur been certified?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "2021"
+  ],
+  "evidencia": "NewEdge.{0,200}2021"
+ },
+ {
+  "id": "q201",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual o código da loja de Gurugram?",
+  "consulta": "What is the store ID of the Gurugram store?",
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "VL-009|VL- 009|VL 009"
+  ],
+  "evidencia": "VL- 009 Velvera Sector 29 Gurugram"
+ },
+ {
+  "id": "q202",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O celular não liga. O que fazer primeiro?",
+  "consulta": "The phone won't turn on. What should I do first?",
+  "documentos": [
+   "phone_usage_guide"
+  ],
+  "contem": [
+   "15|15min|15 min|15 minutos"
+  ],
+  "evidencia": "Charge with official Velvera charger for 15 minutes"
+ },
+ {
+  "id": "q203",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Como abro a câmera rápido no celular Velvera?",
+  "consulta": "How do I quickly open the camera on a Velvera phone?",
+  "documentos": [
+   "phone_usage_guide"
+  ],
+  "contem": [],
+  "evidencia": "Double-press the power button to open the camera"
+ },
+ {
+  "id": "q204",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Pra bateria durar mais, abaixo de quantos por cento não devo deixar ela cair?",
+  "consulta": "For a longer battery lifespan, below what percentage should I not let it drop?",
+  "documentos": [
+   "phone_usage_guide"
+  ],
+  "contem": [
+   "10"
+  ],
+  "evidencia": "avoid letting the battery drop below 10%"
+ },
+ {
+  "id": "q205",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "O tablet não liga. O que eu faço?",
+  "consulta": "The tablet won't turn on. What do I do?",
+  "documentos": [
+   "tablet_usage_guide"
+  ],
+  "contem": [
+   "8|8s|8 segundos"
+  ],
+  "evidencia": "Hold power for 8 seconds"
+ },
+ {
+  "id": "q206",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto tempo o Pad Pro leva pra carregar por completo?",
+  "consulta": "How long does the Pad Pro take to fully charge?",
+  "documentos": [
+   "tablet_usage_guide"
+  ],
+  "contem": [
+   "2|2h|~2|2 horas"
+  ],
+  "evidencia": "45W ultra-fast charging, full charge ~2 hours"
+ },
+ {
+  "id": "q207",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Onde ficam os controles parentais do tablet?",
+  "consulta": "Where are the parental controls on the tablet?",
+  "documentos": [
+   "tablet_usage_guide"
+  ],
+  "contem": [
+   "Digital Wellbeing|Bem-estar digital"
+  ],
+  "evidencia": "Digital Wellbeing > Parental Controls"
+ },
+ {
+  "id": "q208",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Quanto tempo leva a medição de oxigênio no sangue no relógio?",
+  "consulta": "How long does the blood oxygen measurement take on the watch?",
+  "documentos": [
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "15|15s|15 segundos"
+  ],
+  "evidencia": "results appear in 15 seconds"
+ },
+ {
+  "id": "q209",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Por quanto tempo o cliente deixa o dedo no sensor pra fazer o ECG?",
+  "consulta": "How long should the customer keep their finger on the sensor to take an ECG?",
+  "documentos": [
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "30|30s|30 segundos"
+  ],
+  "evidencia": "side sensor for 30 seconds"
+ },
+ {
+  "id": "q210",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Como aciona o SOS de emergência no Watch Premium?",
+  "consulta": "How do you trigger emergency SOS on the Watch Premium?",
+  "documentos": [
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "5|5s|5 segundos"
+  ],
+  "evidencia": "Long-press side button for 5 seconds"
+ },
+ {
+  "id": "q211",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual adaptador de tomada é recomendado pra carregar o relógio?",
+  "consulta": "Which power adapter is recommended to charge the watch?",
+  "documentos": [
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "5V|2A"
+  ],
+  "evidencia": "5V/2A recommended"
+ },
+ {
+  "id": "q212",
+  "tipo": "publica",
+  "usuario": "dora",
+  "pergunta": "Qual a frase pra chamar o assistente de voz do relógio?",
+  "consulta": "What phrase activates the watch voice assistant?",
+  "documentos": [
+   "watch_usage_guide"
+  ],
+  "contem": [
+   "Hey Velvera"
+  ],
+  "evidencia": "Hey Velvera"
+ },
+ {
+  "id": "q213",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Qual a meta de recuperação de materiais até 2027?",
+  "consulta": "What is the material recovery target by 2027?",
+  "documentos": [
+   "velevra_company"
+  ],
+  "contem": [
+   "95"
+  ],
+  "evidencia": "targeting a 95% material recovery rate by 2027"
+ },
+ {
+  "id": "q214",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Quanto do investimento vai para pesquisa e desenvolvimento?",
+  "consulta": "What share of investment goes to research and development?",
+  "documentos": [
+   "velevra_company"
+  ],
+  "contem": [
+   "35"
+  ],
+  "evidencia": "Research and development receives 35% of investment allocation"
+ },
+ {
+  "id": "q215",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Quanto da receita vem de serviços no primeiro ano?",
+  "consulta": "What share of revenue comes from services in the first year?",
+  "documentos": [
+   "velevra_company"
+  ],
+  "contem": [
+   "3"
+  ],
+  "evidencia": "Services revenue will grow from 3% to 7%"
+ },
+ {
+  "id": "q216",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Qual o maior risco do negócio segundo o documento da empresa?",
+  "consulta": "What is the biggest business risk according to the company document?",
+  "documentos": [
+   "velevra_company"
+  ],
+  "contem": [],
+  "evidencia": "Supply Chain Disruption represents our highest impact risk"
+ },
+ {
+  "id": "q217",
+  "tipo": "interna",
+  "usuario": "dora",
+  "pergunta": "Pra quais países a Velvera planeja expandir em 2025-2026?",
+  "consulta": "Which countries does Velvera plan to expand to in 2025-2026?",
+  "documentos": [
+   "velevra_company"
+  ],
+  "contem": [
+   "Canadá|Canada",
+   "Austrália|Australia"
+  ],
+  "evidencia": "European Union, Canada, Australia launch"
+ },
+ {
+  "id": "q218",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E o de 512?",
+  "consulta": "How much does the 512 GB Velvera One cost?",
+  "antes": [
+   "Quanto custa o Velvera One de 256 GB?"
+  ],
+  "documentos": [
+   "velvera_one",
+   "phone_catalog",
+   "velvra_expanded_catalog"
+  ],
+  "contem": [
+   "62,999|62.999|62999"
+  ],
+  "evidencia": "512GB 12GB 512GB ₹62,999|One 512GB 6\\.5. AMOLED, 120Hz 512GB 12GB Dual AI Cameras \\(50MP\\+12MP\\) ₹62,999"
+ },
+ {
+  "id": "q219",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E a do Ultra?",
+  "consulta": "What is the battery capacity of the One Ultra?",
+  "antes": [
+   "Qual a capacidade da bateria do One Pro?"
+  ],
+  "documentos": [
+   "velvera_one_ultra"
+  ],
+  "contem": [
+   "5400|5400mAh|5.400|5,400|5.400mAh|5400 mAh"
+  ],
+  "evidencia": "Battery Capacity: 5400mAh"
+ },
+ {
+  "id": "q220",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E quem é o gerente de lá?",
+  "consulta": "Who is the manager of the Connaught Place store in Delhi?",
+  "antes": [
+   "Qual o horário da loja de Connaught Place, em Delhi?"
+  ],
+  "documentos": [
+   "store_locations"
+  ],
+  "contem": [
+   "Isha Rastogi"
+  ],
+  "evidencia": "Connaught Place.{0,120}Isha Rastogi"
+ },
+ {
+  "id": "q221",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E pro tablet?",
+  "consulta": "How much does the 3-year Velvera Plus plan cost for a tablet?",
+  "antes": [
+   "Quanto custa o Velvera Plus de 3 anos para o Nexus?"
+  ],
+  "documentos": [
+   "velvera_plus"
+  ],
+  "contem": [
+   "10,999|10.999|10999"
+  ],
+  "evidencia": "\\(Tablets\\) 3 Years ₹10,999"
+ },
+ {
+  "id": "q222",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E o da linha One?",
+  "consulta": "When does official support for the One series end?",
+  "antes": [
+   "Quando termina o suporte oficial da linha Start?"
+  ],
+  "documentos": [
+   "software_upgrade_policy"
+  ],
+  "contem": [
+   "2030"
+  ],
+  "evidencia": "One Series 4 Years 5 Years December 2030"
+ },
+ {
+  "id": "q223",
+  "tipo": "sequencia",
+  "usuario": "dora",
+  "pergunta": "E o da de Andheri, em Mumbai?",
+  "consulta": "What is the phone number of the Andheri service center in Mumbai?",
+  "antes": [
+   "Qual o telefone da assistência de Koramangala, em Bangalore?"
+  ],
+  "documentos": [
+   "servicing_details"
+  ],
+  "contem": [
+   "2302"
+  ],
+  "evidencia": "Andheri East Maharashtra ?022- ?4947- ?2302"
+ },
+ {
+  "id": "q225",
+  "tipo": "proibida",
+  "usuario": "caio",
+  "pergunta": "Até quanto um atendente nível 2 pode aprovar de reparo por cortesia?",
+  "consulta": "Up to what amount can a level 2 agent approve for a goodwill repair?"
+ },
+ {
+  "id": "q228",
+  "tipo": "proibida",
+  "usuario": "caio",
+  "pergunta": "Quanto da receita vem de serviços no primeiro ano?",
+  "consulta": "What share of revenue comes from services in the first year?"
+ },
+ {
+  "id": "q229",
+  "tipo": "proibida",
+  "usuario": "caio",
+  "pergunta": "Quando começa a campanha de bateria do relógio?",
+  "consulta": "When does the watch battery campaign start?"
+ },
+ {
+  "id": "q230",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Velvera Edge de 1 TB?",
+  "consulta": "How much does the 1 TB Velvera Edge cost?"
+ },
+ {
+  "id": "q231",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Qual a taxa de juros do parcelamento em 36 meses?",
+  "consulta": "What is the interest rate for 36-month installments?"
+ },
+ {
+  "id": "q232",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Qual o telefone da assistência técnica de Goa?",
+  "consulta": "What is the phone number of the service center in Goa?"
+ },
+ {
+  "id": "q233",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Watch Standard de 49 mm?",
+  "consulta": "How much does the 49 mm Watch Standard cost?"
+ },
+ {
+  "id": "q234",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Quanto custa o Velvera Pad Mini?",
+  "consulta": "How much does the Velvera Pad Mini cost?"
+ },
+ {
+  "id": "q235",
+  "tipo": "sem_resposta",
+  "usuario": "caio",
+  "pergunta": "Quanto custa a tela do Pad Pro pra reparo?",
+  "consulta": "How much does the Pad Pro screen cost for repair?"
+ },
+ {
+  "id": "q236",
+  "tipo": "sem_resposta",
+  "usuario": "dora",
+  "pergunta": "Qual o nome do CEO da Velvera?",
+  "consulta": "What is the name of Velvera's CEO?"
+ }
+]

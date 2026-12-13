@@ -1,0 +1,729 @@
+[
+  {
+    "id": "q01",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a garantia padrão dos produtos de áudio?",
+    "consulta": "What is the standard warranty for audio products?",
+    "documentos": [
+      "warranty_and_service",
+      "velvera_audio"
+    ],
+    "contem": [
+      "12|1 ano|um ano|1 Year"
+    ],
+    "evidencia": "Audio Products 12 Months|1 Year Limited Warranty"
+  },
+  {
+    "id": "q02",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Até quantos anos dá pra estender a garantia de um smartphone?",
+    "consulta": "Up to how many years can a smartphone's warranty be extended?",
+    "documentos": [
+      "warranty_and_service"
+    ],
+    "contem": [
+      "4"
+    ],
+    "evidencia": "Smartphones 24 Months Up to 4 Years"
+  },
+  {
+    "id": "q03",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quantos acionamentos por ano o Velvera Care+ permite?",
+    "consulta": "How many claims per year does Velvera Care+ allow?",
+    "documentos": [
+      "warranty_and_service"
+    ],
+    "contem": [
+      "2|two|dois|duas"
+    ],
+    "evidencia": "Two claims per coverage year"
+  },
+  {
+    "id": "q04",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Em quantas cidades existe atendimento em domicílio?",
+    "consulta": "In how many cities is at-home service available?",
+    "documentos": [
+      "warranty_and_service"
+    ],
+    "contem": [
+      "200"
+    ],
+    "evidencia": "Available in 200\\+ cities"
+  },
+  {
+    "id": "q05",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o e-mail para dúvidas de manutenção de empresas?",
+    "consulta": "What is the email for business maintenance inquiries?",
+    "documentos": [
+      "warranty_and_service"
+    ],
+    "contem": [
+      "b2bcare@velvera.com"
+    ],
+    "evidencia": "b2bcare@velvera\\.com"
+  },
+  {
+    "id": "q06",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o telefone do suporte exclusivo para membros Care+?",
+    "consulta": "What is the phone number of the exclusive support line for Care+ members?",
+    "documentos": [
+      "servicing_details"
+    ],
+    "contem": [
+      "1800-210-5030"
+    ],
+    "evidencia": "1800-210-5030"
+  },
+  {
+    "id": "q07",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Reparo pago tem garantia de quantos dias?",
+    "consulta": "How many days of warranty does a paid repair have?",
+    "documentos": [
+      "servicing_details"
+    ],
+    "contem": [
+      "90"
+    ],
+    "evidencia": "90-day post-repair warranty"
+  },
+  {
+    "id": "q08",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quanto tempo leva o conserto na assistência de Karol Bagh, em Delhi?",
+    "consulta": "How long does a repair take at the Karol Bagh service center in Delhi?",
+    "documentos": [
+      "servicing_details"
+    ],
+    "contem": [
+      "3-7|3 a 7"
+    ],
+    "evidencia": "Karol Bagh.{0,90}3-7 business days"
+  },
+  {
+    "id": "q09",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quando termina o suporte oficial da linha Start?",
+    "consulta": "When does official support for the Start series end?",
+    "documentos": [
+      "software_upgrade_policy"
+    ],
+    "contem": [
+      "2027"
+    ],
+    "evidencia": "Start Series 1 Year 2 Years March 2027"
+  },
+  {
+    "id": "q10",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Por quantos anos a linha Nexus recebe atualização de segurança?",
+    "consulta": "For how many years does the Nexus series receive security updates?",
+    "documentos": [
+      "software_upgrade_policy"
+    ],
+    "contem": [
+      "5"
+    ],
+    "evidencia": "Nexus Series 4 Years 5 Years"
+  },
+  {
+    "id": "q11",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Com que frequência saem as correções de segurança?",
+    "consulta": "How often are security fixes released?",
+    "documentos": [
+      "software_upgrade_policy"
+    ],
+    "contem": [
+      "monthly|mensal|mês|mensais|mensalmente"
+    ],
+    "evidencia": "Security Patches: Monthly"
+  },
+  {
+    "id": "q12",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a taxa de juros do parcelamento em 24 meses?",
+    "consulta": "What is the interest rate for paying in 24 monthly installments?",
+    "documentos": [
+      "purchasing"
+    ],
+    "contem": [
+      "4.99|4,99"
+    ],
+    "evidencia": "24 Months 4\\.99%"
+  },
+  {
+    "id": "q13",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Em quantas cidades metropolitanas há entrega no mesmo dia?",
+    "consulta": "In how many metropolitan cities is same-day delivery available?",
+    "documentos": [
+      "purchasing"
+    ],
+    "contem": [
+      "45"
+    ],
+    "evidencia": "Same-Day: Available in 45"
+  },
+  {
+    "id": "q14",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quanto dá pra ganhar em créditos verdes na reciclagem?",
+    "consulta": "How much can you earn in green credits from recycling?",
+    "documentos": [
+      "environmental_policy"
+    ],
+    "contem": [
+      "1,500|1.500|1500"
+    ],
+    "evidencia": "1,500 in green credits"
+  },
+  {
+    "id": "q15",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o pedido mínimo para personalizar aparelhos corporativos?",
+    "consulta": "What is the minimum order to customize corporate devices?",
+    "documentos": [
+      "corporate_booking_faqs",
+      "corporate_booking"
+    ],
+    "contem": [
+      "25"
+    ],
+    "evidencia": "orders starting at 25 units"
+  },
+  {
+    "id": "q16",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o prazo máximo de crédito no plano corporativo?",
+    "consulta": "What is the maximum credit term in the corporate plan?",
+    "documentos": [
+      "corporate_booking",
+      "corporate_booking_faqs"
+    ],
+    "contem": [
+      "60"
+    ],
+    "evidencia": "Credit terms up to 60 days"
+  },
+  {
+    "id": "q17",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o preço do relógio Premium de 49 mm em rúpias?",
+    "consulta": "What is the price of the Premium 49 mm watch in rupees?",
+    "documentos": [
+      "velvera_watch",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "54,999|54.999|54999"
+    ],
+    "evidencia": "Premium 49mm.{0,150}54,999"
+  },
+  {
+    "id": "q18",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quantos dias dura a bateria do relógio Deluxe de 46 mm?",
+    "consulta": "How many days does the battery of the Deluxe 46 mm watch last?",
+    "documentos": [
+      "velvera_watch",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "8"
+    ],
+    "evidencia": "Deluxe 46mm.{0,80}8 days"
+  },
+  {
+    "id": "q19",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual o processador do Velvera Pad Pro de 12,9 polegadas?",
+    "consulta": "What processor does the 12.9-inch Velvera Pad Pro have?",
+    "documentos": [
+      "velvera_pad",
+      "tablet_catalog",
+      "velvra_expanded_catalog",
+      "build_your_own"
+    ],
+    "contem": [
+      "8+ Gen 1"
+    ],
+    "evidencia": "Pro 12\\.9.{0,80}8\\+ Gen 1"
+  },
+  {
+    "id": "q20",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quanto custa o Velvera One Pro de 512 GB em rúpias?",
+    "consulta": "How much does the 512 GB Velvera One Pro cost in rupees?",
+    "documentos": [
+      "velvera_one_pro",
+      "phone_catalog",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "72,999|72.999|72999"
+    ],
+    "evidencia": "512GB.{0,100}72,999"
+  },
+  {
+    "id": "q21",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a taxa de atualização da tela do One Pro?",
+    "consulta": "What is the screen refresh rate of the One Pro?",
+    "documentos": [
+      "velvera_one_pro",
+      "phone_catalog",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "144|144Hz"
+    ],
+    "evidencia": "Refresh Rate: 144Hz"
+  },
+  {
+    "id": "q22",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a proteção contra água dos Velvera Buds?",
+    "consulta": "What water protection do the Velvera Buds have?",
+    "documentos": [
+      "audio_usage_guide",
+      "velvera_audio",
+      "audio_catalog",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "IPX4"
+    ],
+    "evidencia": "IPX4"
+  },
+  {
+    "id": "q23",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quanto tempo de música os Buds ganham com 15 minutos de carga?",
+    "consulta": "How much music playback do the Buds get from 15 minutes of charging?",
+    "documentos": [
+      "audio_usage_guide",
+      "velvera_audio"
+    ],
+    "contem": [
+      "1.5|1,5|uma hora e meia"
+    ],
+    "evidencia": "15 minutes charge provides up to 1\\.5 hours|15 min = 1\\.5 hr"
+  },
+  {
+    "id": "q24",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a versão mínima do Android para usar o relógio?",
+    "consulta": "What is the minimum Android version to use the watch?",
+    "documentos": [
+      "watch_usage_guide",
+      "velvera_watch"
+    ],
+    "contem": [
+      "9"
+    ],
+    "evidencia": "Android 9"
+  },
+  {
+    "id": "q25",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a potência máxima somada das portas do Desktop Hub?",
+    "consulta": "What is the maximum combined power of the Desktop Hub ports?",
+    "documentos": [
+      "usage_guide_chargers",
+      "accessories"
+    ],
+    "contem": [
+      "100|100W"
+    ],
+    "evidencia": "100W Desktop Hub"
+  },
+  {
+    "id": "q26",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Quanto custa o carregador GaN de 65W?",
+    "consulta": "How much does the 65W GaN charger cost?",
+    "documentos": [
+      "accessories",
+      "velvra_expanded_catalog"
+    ],
+    "contem": [
+      "3,499|3.499|3499|42"
+    ],
+    "evidencia": "65W GaN Charger.{0,700}3,499"
+  },
+  {
+    "id": "q27",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Qual a economia do pacote Creator Pro?",
+    "consulta": "How much do you save with the Creator Pro bundle?",
+    "documentos": [
+      "promotional_offers"
+    ],
+    "contem": [
+      "17,999|17.999|17999"
+    ],
+    "evidencia": "Creator.{0,200}17,999"
+  },
+  {
+    "id": "q28",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Até que idade vale a oferta de estudante?",
+    "consulta": "Up to what age is the student offer valid?",
+    "documentos": [
+      "promotional_offers"
+    ],
+    "contem": [
+      "25"
+    ],
+    "evidencia": "under 25"
+  },
+  {
+    "id": "q29",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "Que porcentagem de papel reciclado a embalagem usa?",
+    "consulta": "What percentage of recycled paper does the packaging use?",
+    "documentos": [
+      "environmental_policy"
+    ],
+    "contem": [
+      "100"
+    ],
+    "evidencia": "100% recycled paper"
+  },
+  {
+    "id": "q30",
+    "tipo": "publica",
+    "usuario": "dora",
+    "pergunta": "A linha Core tem modo desktop?",
+    "consulta": "Does the Core series have desktop mode?",
+    "documentos": [
+      "software_upgrade_policy"
+    ],
+    "contem": [
+      "não|no|❌"
+    ],
+    "fora": "A resposta está num ícone (✓ ou ✗) da tabela, e o ícone se perde quando o PDF vira texto."
+  },
+  {
+    "id": "q31",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "O Edge para de carregar em 80%, qual versão de firmware devo instalar?",
+    "consulta": "The Edge stops charging at 80%, which firmware version should I install?",
+    "documentos": [
+      "service_bulletin_sb014"
+    ],
+    "contem": [
+      "6.0.3"
+    ],
+    "evidencia": "firmware 6\\.0\\.3"
+  },
+  {
+    "id": "q32",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "Quanto tempo leva o serviço do boletim SB-014?",
+    "consulta": "How long does the service in bulletin SB-014 take?",
+    "documentos": [
+      "service_bulletin_sb014"
+    ],
+    "contem": [
+      "25"
+    ],
+    "evidencia": "Estimated service time: 25 minutes"
+  },
+  {
+    "id": "q33",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "A caneta do Pad desconecta depois da espera. Por quantos segundos desligo o Bluetooth?",
+    "consulta": "The Pad stylus disconnects after standby. For how many seconds should I turn off Bluetooth?",
+    "documentos": [
+      "known_issues"
+    ],
+    "contem": [
+      "10"
+    ],
+    "evidencia": "Bluetooth off for 10 seconds"
+  },
+  {
+    "id": "q34",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "A câmera do Nexus trava em 8K. Quanto tempo deixo esfriar?",
+    "consulta": "The Nexus camera freezes in 8K. How long should I let it cool down?",
+    "documentos": [
+      "known_issues"
+    ],
+    "contem": [
+      "15"
+    ],
+    "evidencia": "cool for 15 minutes"
+  },
+  {
+    "id": "q35",
+    "tipo": "interna",
+    "usuario": "caio",
+    "pergunta": "Bateria estufada: em quanto tempo preciso acionar a segurança?",
+    "consulta": "Swollen battery: how soon do I need to call the safety team?",
+    "documentos": [
+      "escalation_matrix"
+    ],
+    "contem": [
+      "1"
+    ],
+    "evidencia": "Safety Desk within 1 hour"
+  },
+  {
+    "id": "q36",
+    "tipo": "interna",
+    "usuario": "caio",
+    "pergunta": "Cliente ameaçou processar. Qual o prazo para acionar o jurídico?",
+    "consulta": "A customer threatened to sue. What is the deadline to contact the legal team?",
+    "documentos": [
+      "escalation_matrix"
+    ],
+    "contem": [
+      "2"
+    ],
+    "evidencia": "Legal threat Legal Desk 2 hours"
+  },
+  {
+    "id": "q37",
+    "tipo": "interna",
+    "usuario": "caio",
+    "pergunta": "Qual o preço da tela do Velvera One Pro para reparo?",
+    "consulta": "What is the price of the Velvera One Pro screen for repair?",
+    "documentos": [
+      "spare_parts_prices"
+    ],
+    "contem": [
+      "14200|14,200|14.200"
+    ],
+    "evidencia": "Display assembly Velvera One Pro 14,200"
+  },
+  {
+    "id": "q38",
+    "tipo": "interna",
+    "usuario": "caio",
+    "pergunta": "Qual o prazo de entrega da porta de carga do Nexus?",
+    "consulta": "What is the delivery time for the Nexus charging port?",
+    "documentos": [
+      "spare_parts_prices"
+    ],
+    "contem": [
+      "4"
+    ],
+    "evidencia": "Charging port Velvera Nexus 1,900 4 days"
+  },
+  {
+    "id": "q39",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "Até quanto um gerente pode aprovar de reparo por cortesia?",
+    "consulta": "Up to what amount can a manager approve for a courtesy repair?",
+    "documentos": [
+      "goodwill_limits"
+    ],
+    "contem": [
+      "15000|15,000|15.000"
+    ],
+    "evidencia": "Managers can approve up to INR 15,000"
+  },
+  {
+    "id": "q40",
+    "tipo": "interna",
+    "usuario": "dora",
+    "pergunta": "Quando começa a campanha de bateria do relógio?",
+    "consulta": "When does the watch battery campaign start?",
+    "documentos": [
+      "watch_battery_campaign"
+    ],
+    "contem": [
+      "2027"
+    ],
+    "evidencia": "campaign starts on 2027-02-15"
+  },
+  {
+    "id": "q41",
+    "tipo": "vigencia",
+    "usuario": "dora",
+    "pergunta": "Qual a garantia padrão de um smartphone?",
+    "consulta": "What is the standard warranty of a smartphone?",
+    "documentos": [
+      "warranty_and_service",
+      "warranty_handbook_2026"
+    ],
+    "contem": [
+      "24"
+    ],
+    "evidencia": "Smartphones 24 Months|Smartphones: standard warranty of 24 months",
+    "proibidos": [
+      "warranty_handbook_2023"
+    ]
+  },
+  {
+    "id": "q42",
+    "tipo": "vigencia",
+    "usuario": "dora",
+    "pergunta": "Por quantos meses a bateria é coberta?",
+    "consulta": "For how many months is the battery covered?",
+    "documentos": [
+      "warranty_handbook_2026"
+    ],
+    "contem": [
+      "18"
+    ],
+    "evidencia": "Battery: covered for 18 months",
+    "proibidos": [
+      "warranty_handbook_2023"
+    ]
+  },
+  {
+    "id": "q43",
+    "tipo": "vigencia",
+    "usuario": "dora",
+    "pergunta": "Por quantos meses a bateria era coberta?",
+    "consulta": "For how many months was the battery covered?",
+    "data": "2024-06-01",
+    "documentos": [
+      "warranty_handbook_2023"
+    ],
+    "contem": [
+      "6"
+    ],
+    "evidencia": "Battery: covered for 6 months",
+    "proibidos": [
+      "warranty_handbook_2026"
+    ]
+  },
+  {
+    "id": "q44",
+    "tipo": "vigencia",
+    "usuario": "dora",
+    "pergunta": "Cadastrar o produto no aplicativo em 30 dias aumenta a garantia em quantos meses?",
+    "consulta": "Registering the product in the app within 30 days extends the warranty by how many months?",
+    "documentos": [
+      "warranty_and_service",
+      "warranty_handbook_2026"
+    ],
+    "contem": [
+      "3"
+    ],
+    "evidencia": "within 30 days adds 3 months|extra 3 months warranty",
+    "proibidos": [
+      "warranty_handbook_2023"
+    ]
+  },
+  {
+    "id": "q47",
+    "tipo": "proibida",
+    "usuario": "caio",
+    "pergunta": "Quais relógios entram na campanha de troca de bateria?",
+    "consulta": "Which watches are part of the battery replacement campaign?"
+  },
+  {
+    "id": "q48",
+    "tipo": "proibida",
+    "usuario": "caio",
+    "pergunta": "Até quanto um gerente pode aprovar de reparo por cortesia?",
+    "consulta": "Up to what amount can a manager approve for a courtesy repair?"
+  },
+  {
+    "id": "q49",
+    "tipo": "sem_resposta",
+    "usuario": "dora",
+    "pergunta": "Qual o preço do Velvera Fold?",
+    "consulta": "What is the price of the Velvera Fold?"
+  },
+  {
+    "id": "q50",
+    "tipo": "sem_resposta",
+    "usuario": "dora",
+    "pergunta": "Qual o telefone do presidente da Velvera no Brasil?",
+    "consulta": "What is the phone number of the president of Velvera in Brazil?"
+  },
+  {
+    "id": "q51",
+    "tipo": "sem_resposta",
+    "usuario": "dora",
+    "pergunta": "Quantas unidades do One Pro foram vendidas em 2025?",
+    "consulta": "How many One Pro units were sold in 2025?"
+  },
+  {
+    "id": "q52",
+    "tipo": "sem_resposta",
+    "usuario": "dora",
+    "pergunta": "O Velvera Watch mede glicose no sangue?",
+    "consulta": "Does the Velvera Watch measure blood glucose?"
+  },
+  {
+    "id": "q53",
+    "tipo": "sequencia",
+    "usuario": "dora",
+    "pergunta": "E a do tablet?",
+    "consulta": "What is the standard warranty of a tablet?",
+    "antes": [
+      "Qual a garantia padrão de um smartphone?"
+    ],
+    "documentos": [
+      "warranty_and_service",
+      "warranty_handbook_2026"
+    ],
+    "contem": [
+      "24"
+    ],
+    "evidencia": "Tablets 24 Months|Tablets: standard warranty of 24 months"
+  },
+  {
+    "id": "q54",
+    "tipo": "sequencia",
+    "usuario": "dora",
+    "pergunta": "E a da linha Core?",
+    "consulta": "When does official support for the Core series end?",
+    "antes": [
+      "Quando termina o suporte oficial da linha Edge?"
+    ],
+    "documentos": [
+      "software_upgrade_policy"
+    ],
+    "contem": [
+      "2028"
+    ],
+    "evidencia": "Core Series 2 Years 3 Years August 2028"
+  }
+]

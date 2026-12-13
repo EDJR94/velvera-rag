@@ -1,0 +1,143 @@
+{
+  "accessories.pdf": {
+    "nivel": "publico"
+  },
+  "audio_catalog.pdf": {
+    "nivel": "publico"
+  },
+  "audio_usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "awards_and_recognition.pdf": {
+    "nivel": "publico"
+  },
+  "build_your_own.pdf": {
+    "nivel": "publico"
+  },
+  "contact_info.pdf": {
+    "nivel": "publico"
+  },
+  "corporate_booking.pdf": {
+    "nivel": "publico"
+  },
+  "corporate_booking_faqs.pdf": {
+    "nivel": "publico"
+  },
+  "environmental_policy.pdf": {
+    "nivel": "publico"
+  },
+  "phone_catalog.pdf": {
+    "nivel": "publico"
+  },
+  "phone_usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "productivity_tools_usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "promotional_offers.pdf": {
+    "nivel": "publico"
+  },
+  "purchasing.pdf": {
+    "nivel": "publico"
+  },
+  "servicing_details.pdf": {
+    "nivel": "publico"
+  },
+  "software_upgrade_policy.pdf": {
+    "nivel": "publico"
+  },
+  "special_editions.pdf": {
+    "nivel": "publico"
+  },
+  "store_locations.pdf": {
+    "nivel": "publico"
+  },
+  "tablet_catalog.pdf": {
+    "nivel": "publico"
+  },
+  "tablet_usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "terms_and_conditions.pdf": {
+    "nivel": "publico"
+  },
+  "usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "usage_guide_chargers.pdf": {
+    "nivel": "publico"
+  },
+  "velevra_company.pdf": {
+    "nivel": "gerencia"
+  },
+  "velevra_start.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_audio.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_core.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_edge.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_nexus.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_one.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_one_pro.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_one_ultra.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_pad.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_plus.pdf": {
+    "nivel": "publico"
+  },
+  "velvera_watch.pdf": {
+    "nivel": "publico"
+  },
+  "velvra_expanded_catalog.pdf": {
+    "nivel": "publico"
+  },
+  "warranty_and_service.pdf": {
+    "nivel": "publico"
+  },
+  "watch_usage_guide.pdf": {
+    "nivel": "publico"
+  },
+  "service_bulletin_sb014.pdf": {
+    "nivel": "nivel1"
+  },
+  "known_issues.pdf": {
+    "nivel": "nivel1"
+  },
+  "warranty_handbook_2023.pdf": {
+    "nivel": "nivel1",
+    "vale_de": "2023-01-01",
+    "vale_ate": "2025-12-31"
+  },
+  "warranty_handbook_2026.pdf": {
+    "nivel": "nivel1",
+    "vale_de": "2026-01-01"
+  },
+  "escalation_matrix.pdf": {
+    "nivel": "nivel2"
+  },
+  "spare_parts_prices.pdf": {
+    "nivel": "nivel2"
+  },
+  "goodwill_limits.pdf": {
+    "nivel": "gerencia"
+  },
+  "watch_battery_campaign.pdf": {
+    "nivel": "gerencia"
+  }
+}

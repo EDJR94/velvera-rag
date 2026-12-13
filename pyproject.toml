@@ -1,0 +1,46 @@
+[project]
+name = "velvera-rag"
+version = "0.1.0"
+description = "Assistente de suporte da Velvera: RAG com LangChain, Gemini, Qdrant, Agent Retrieval, FastAPI, Streamlit e Cloud Run"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  # LangChain: documentos, cortes, bancos de vetores e o chat do Gemini
+  "langchain-core",
+  "langchain-text-splitters",
+  "langchain-google-genai",
+  "langchain-qdrant",
+  "langchain-google-vertexai",
+  # Google: embeddings do Gemini e o bucket
+  "google-genai",
+  "google-cloud-storage",
+  # Banco de vetores no seu computador
+  "qdrant-client",
+  # Ler PDF, busca por palavras e re-ranking
+  "pypdf",
+  "rank-bm25",
+  "fastembed",
+  "numpy",
+  # API e configuração
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-settings",
+]
+
+[dependency-groups]
+# A tela fica num grupo separado: a imagem da API não precisa do Streamlit (nem do pandas e do pyarrow que vêm com ele)
+tela = [
+    "streamlit",
+    "httpx",
+    "pydantic-settings",
+    "streamlit-pdf-viewer>=0.0.30",
+]
+dev = ["pytest", "reportlab", "httpx"]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "tela"] # no seu computador, uv sync instala tudo
+
+[tool.pytest.ini_options]
+testpaths = ["testes"]
+pythonpath = ["."]

@@ -1,0 +1,55 @@
+# Tudo no seu computador: o banco (Qdrant), a API e a tela. O Gemini continua no Google Cloud:
+# a API usa o seu login do gcloud, que entra no container só para leitura (veja o volume da api).
+#
+#   docker compose up -d qdrant              # 1. sobe só o banco
+#   uv run python -m scripts.indexar         # 2. guarda os trechos nele (uma vez)
+#   docker compose up --build                # 3. sobe tudo
+#
+# Tela: http://localhost:8501   API: http://localhost:8000/docs   Qdrant: http://localhost:6333/dashboard
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.15.5
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant:/qdrant/storage # os vetores continuam lá quando o container para
+
+  api:
+    build: .
+    image: velvera-rag-api
+    env_file:
+      - path: .env
+        required: false # sem .env, valem os padrões do código
+    environment:
+      BANCO: qdrant
+      ARMAZEM: pasta
+      QDRANT_URL: http://qdrant:6333 # dentro do Docker, o banco se chama "qdrant", e não "localhost"
+      CLOUDSDK_CONFIG: /gcloud # onde a biblioteca do Google procura o login, dentro do container
+    volumes:
+      - ./dados/pdfs:/projeto/dados/pdfs:ro # os PDFs, para a tela poder mostrar e baixar a fonte
+      # O login do gcloud do seu computador, só para leitura. Se o CLOUDSDK_CONFIG estiver no .env
+      # (a pasta do gcloud do curso), é essa pasta que entra. Se não, a padrão.
+      - ${CLOUDSDK_CONFIG:-~/.config/gcloud}:/gcloud:ro
+    ports:
+      - "8000:8080"
+    depends_on:
+      - qdrant
+
+  tela:
+    build:
+      context: .
+      dockerfile: Dockerfile.tela
+    image: velvera-rag-tela
+    env_file:
+      - path: .env
+        required: false # sem .env, valem os padrões do código
+    environment:
+      API_URL: http://api:8080
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+volumes:
+  qdrant:
