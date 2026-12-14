@@ -1,10 +1,10 @@
-# Um RAG em 9 blocos: a versão enxuta do projeto, a do artigo "Crie seu primeiro chatbot com RAG".
+# Um RAG em 8 blocos: a versão enxuta do projeto, a do artigo "Crie seu primeiro chatbot com RAG".
 #
 # Cada "# %%" é um bloco. No VS Code ou no Cursor dá pra rodar um de cada vez, como num notebook.
 # Ou roda tudo de uma vez, da raiz do repositório:
 #   uv sync
 #   uv run python -m scripts.baixar_pdfs
-#   uv run python exemplos/chatbot_em_9_blocos.py
+#   uv run python exemplos/chatbot_em_8_blocos.py
 # Antes, troca o PROJETO do bloco 1 pelo id do seu projeto no Google Cloud.
 # O bloco 5 chama o embedding uma vez por chunk (uns 260): leva perto de 1 minuto e meio.
 
@@ -39,7 +39,7 @@ import json
 from datetime import date
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-fichas = json.load(open("dados/fichas.json"))  # o nível de acesso e a validade de cada PDF
+fichas = json.load(open("dados/fichas.json"))  # a validade de cada PDF
 cortador = RecursiveCharacterTextSplitter(chunk_size=800, chunk_overlap=100)
 hoje = date.today().isoformat()
 
@@ -49,7 +49,7 @@ for p in paginas:
     if ficha.get("vale_ate", "9999") < hoje:  # documento vencido nem entra
         continue
     for texto in cortador.split_text(p["texto"]):
-        chunks.append({"texto": texto, "arquivo": p["arquivo"], "pagina": p["pagina"], "nivel": ficha["nivel"]})
+        chunks.append({"texto": texto, "arquivo": p["arquivo"], "pagina": p["pagina"]})
 
 print(len(chunks), "chunks")
 print()
@@ -116,26 +116,10 @@ Pergunta: {pergunta}"""
 
 print(responder(pergunta, retrieval(pergunta)))
 
-# %% Quem pode ver o quê
-NIVEIS = {
-    "caio": ["publico", "nivel1", "nivel2"],              # atendente
-    "dora": ["publico", "nivel1", "nivel2", "gerencia"],  # gerente
-}
-
-def retrieval(pergunta, usuario, k=3):
-    so_o_que_pode_ver = models.Filter(must=[
-        models.FieldCondition(key="nivel", match=models.MatchAny(any=NIVEIS[usuario]))
-    ])
-    return banco.query_points("velvera", query=embedding(pergunta, "pergunta"),
-                              query_filter=so_o_que_pode_ver, limit=k).points
-
-for usuario in NIVEIS:
-    print(usuario, "→", [c.payload["arquivo"] for c in retrieval(pergunta, usuario)])
-
 # %% Seu chatbot
-def chatbot(pergunta, usuario):
-    return responder(pergunta, retrieval(pergunta, usuario))
+def chatbot(pergunta):
+    return responder(pergunta, retrieval(pergunta))
 
-print("caio:", chatbot(pergunta, "caio"))
+print(chatbot("Qual a garantia padrão de um smartphone?"))
 print()
-print("dora:", chatbot(pergunta, "dora"))
+print(chatbot("Quantos Velvera One Pro foram vendidos em 2025?"))
