@@ -56,7 +56,14 @@ scripts/         baixar os PDFs, indexar, comparar, avaliar, perguntar, cuidar d
 testes/          testes que rodam sem internet e sem o Google
 dados/           as fichas dos documentos e os PDFs
 docs/            como a aplicação funciona, o plano das aulas e o Google Cloud
+exemplos/        um RAG em 9 blocos, a versão enxuta para estudar
 ```
+
+## Um RAG em 9 blocos
+
+Se você está começando, comece por `exemplos/chatbot_em_9_blocos.py`. São 9 blocos curtos, com umas 90 linhas no total:
+o LLM sozinho, ler os PDFs, chunking, embedding, vector database, retrieval, generation, quem pode ver o quê e o chatbot.
+Cada bloco roda sozinho no VS Code, como num notebook. O resto do repositório é o mesmo caminho, feito para produção.
 
 ## Começando no seu computador
 
